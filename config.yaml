@@ -1,0 +1,19 @@
+artifacts:
+  chunks_path: 'artifacts/chunks.json'
+  index_path: 'artifacts/wikipediaES.index'
+
+text_processing:
+  chunk_size: 1023
+  overlap_factor: 0.2
+  n_samples: 5000
+
+embedding_client:
+  base_url: 'http://192.168.3.18:8080/v1'
+  name: 'Qwen3-Embedding-0.6B.gguf'
+
+generation_client:
+  base_url: 'http://localhost:1234/v1'
+  name: "qwen/qwen3-8b"
+
+rag_settings:
+  task_description: 'Dada una consulta de búsqueda web, recupera los pasajes relevantes que respondan a la consulta.'

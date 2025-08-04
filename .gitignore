@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.log
+*.env
+venv/
+env/
+
+# Generated artifacts
+artifacts/
